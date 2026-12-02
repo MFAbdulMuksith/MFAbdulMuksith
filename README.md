@@ -1,154 +1,113 @@
-**Hi there! 👋**
+# Hi, I'm Abdul Muksith 👋
 
-I hope you're doing well.
+**DevOps Engineer** · AWS · Azure · OVHcloud · Terraform · Docker · CI/CD · Linux
+📍 Sri Lanka · open to on-site, hybrid, remote and relocation
 
----
-
-**ABDUL MUKSITH | Mawanella, Sri Lanka**  
-
-- 📞 +94 766 956 345  
-- 📧 abdulmuksith1996@gmail.com  
-- 🌐 [Facebook](https://www.facebook.com/abdul.muksith.79) | [Instagram](https://www.instagram.com/abdul_pluz/) | [LinkedIn](www.linkedin.com/in/pluz-view-458601197) | [GitHub](https://github.com/MFAbdulMuksith/MFAbdulMuksith)
-
+I build and run cloud infrastructure, CI/CD pipelines and monitoring for multi-environment applications
+(production, pre-production, QA, UAT, staging and development).
+5+ years in IT, including 3+ years of DevOps at **OPStimus Solutions**, where I grew from
+Intern → Associate DevOps Engineer → DevOps Engineer.
 
 ---
 
-**PROFILE SUMMARY**  
+## 🛠️ Tech stack
 
-As an IT support specialist with experience in technical support roles, I am dedicated to utilizing my
-technical skills and interpersonal abilities to provide excellent customer service and contribute to
-team success. I have a proven track record of resolving complex customer issues and managing
-computer networks, hardware, software, and IT infrastructure. My expertise includes data security,
-operating systems, troubleshooting technical issues, remote support, and system performance
-assessment. This enables me to ensure functionality and deliver superior user experiences.
-Additionally, I am committed to ongoing learning to achieve exceptional client outcomes.
+**Cloud & IaC**
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge)
+![OVHcloud](https://img.shields.io/badge/OVHcloud-123F6D?style=for-the-badge&logo=ovh&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Proxmox VE](https://img.shields.io/badge/Proxmox%20VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 
----
+**CI/CD & Containers**
 
-**SKILLS & EXPERTISE**  
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-- IT Support Technician
-- Network Devices Setup (Routers, Switches)
-- LAN and WAN Setup Assistance
-- TCP/IP and Subnetting Understanding
-- Hardware Installation and Cable Management
-- Basic Network Security Knowledge
-- Basic Wireless Network Configurations
-- Basic Network Monitoring Awareness
-- OS Configurations (Windows, Linux)
-- DNS and DHCP Understanding
-- Network Protocol Familiarity (ICMP, HTTP)
-- Firewall and VPN Concepts
-- Documentation and Reporting
-- Help Desk and End-User Support
-- Basic System & Network Administration
-- Hardware and Software Troubleshooting
-- Basic Anti-malware and Security Knowledge
-- IT and Cloud Infrastructure Understanding
-- Communication and Problem Solving
-- Ability to write and execute simple Python scripts
-- Commitment to Continuous Learning
+**Web servers, networking & OS**
 
----
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-**PROFESSIONAL EXPERIENCE**  
+**Monitoring & data**
 
-*JY Optoelectronic Devices Co., LTD, Tainan, Taiwan ROC*  
-*September 2020 - February 2023*  
-- Managed IT infrastructure for smooth operations.
-- Provided timely solutions to complex IT issues.
-- Offered technical support via phone, email, and in-person.
-- Diagnosed and resolved hardware and software issues.
-- Conducted hardware, software, and network troubleshooting.
-- Managed internal IT helpdesk system.
-- Ensured data backups, migration, and system security updates.
-- Assisted in installations, upgrades, and configurations.
-- Supported LAN and WAN setup, demonstrating TCP/IP and subnetting knowledge.
-- Configured basic wireless networks and monitored network activity.
-- Assisted in network monitoring and basic command line usage.
-- Developed awareness of firewall and VPN concepts.
-- Documented and reported network activities and issues.
-- Installed and maintained hardware and peripherals.
-- Assisted in OS configurations for Windows and Linux systems.
-- Provided remote IT support during the COVID-19 pandemic.
-- Conducted tests post-service interruptions to ensure system functionality.
-- Collaborated with cross-functional teams to provide effective IT solutions.
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![PagerDuty](https://img.shields.io/badge/PagerDuty-06AC38?style=for-the-badge&logo=pagerduty&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+<details>
+<summary><b>Full skills list</b></summary>
+<br>
+
+| Area | Tools |
+|---|---|
+| **Cloud** | AWS (advanced), Microsoft Azure, OVHcloud |
+| **AWS services** | EC2, VPC, IAM, AWS Organizations, RDS, S3, EFS, EBS, ECS, Amazon ECR, ALB, AWS WAF, Route 53, ACM, AWS Backup, CloudWatch, CloudTrail |
+| **IaC & CI/CD** | Terraform, Azure DevOps (YAML and Classic pipelines), GitHub Actions, GitLab CI/CD, Bash, YAML |
+| **Containers & virtualization** | Docker, Dockerfiles, Docker Compose, Amazon ECR, Proxmox VE |
+| **Web servers & networking** | Nginx, Apache (HTTPD), Traefik, Caddy, AWS ALB, reverse proxy, path-based routing, Cloudflare, Route 53, TCP/IP, LAN/WAN, firewalls |
+| **Monitoring & alerting** | Prometheus, Grafana, Loki, Node Exporter, AWS CloudWatch, Dozzle, PagerDuty, uptime/URL monitoring |
+| **Security & compliance** | ISO/IEC 27001 (ISMS) audit reporting, IAM, AWS WAF, SSL/TLS, Pritunl VPN, ClamAV, Bitwarden |
+| **Databases** | MySQL, PostgreSQL, MSSQL |
+| **Version control & OS** | Git, GitHub, GitLab, Azure Repos, Gitflow, trunk-based development; Linux, Windows, macOS, Active Directory |
+| **AI & tools** | Claude Code, MCP (Model Context Protocol), ChatGPT, Jira, draw.io |
+
+</details>
 
 ---
 
-**POSITIONS HELD**  
+## ⚙️ What I work on
 
-- Board of Prefects Member
-- Senior Class Leader
-- Student Parliament Prime Minister
-- Vice Captain, Inter House Sports Meet
-- Project Leader: "Horror Movie - 'The Friday 16'"
-- School and University ICT & Media Member
-- Coordinator: Well Digging and Water Supply Project at DMKV
-
----
-
-**ACADEMIC QUALIFICATIONS**  
-
-*Bachelor of Science (Honors) in Department of Digital Applications 2017 - 2022*  
-- Coursework includes Network security, 2D Animation, Database management, Electronic commerce, and more.
-
-*K.G./M.W. Zahira National College, Mawanella, Sri Lanka*  
-*G.C.E. Advanced Level - Commerce Stream 2013 - 2015*  
-- Business / Accounting / Economics
-
-*E-SOFT Metro Campus Kandy*  
-*Diploma in English 2017*  
-- Ministry of Education Sri Lanka
-
-*Institute of Personnel Management Sri Lanka*  
-*Career Guidance and Development 2017*
+- **Cloud infrastructure & migration:** AWS, Azure and OVHcloud across six environment tiers; application and
+  data migrations across cloud accounts and providers; AWS Organizations and cloud cost optimization.
+- **Infrastructure as Code:** provisioning and managing cloud infrastructure with Terraform.
+- **CI/CD & containers:** pipelines in Azure DevOps, GitHub Actions and GitLab CI/CD; Dockerfiles and
+  Docker Compose deployments from Amazon ECR.
+- **Traffic & hosting:** Nginx, Apache, Traefik, Caddy and AWS ALB for reverse proxying, path-based routing
+  and load balancing.
+- **Monitoring:** an uptime monitoring solution with URL checks, health checks and PagerDuty alerting;
+  Prometheus, Grafana and Loki with AWS CloudWatch and CloudTrail.
+- **Security & compliance:** AWS WAF, SSL/TLS, Pritunl VPN, access control, and quarterly
+  ISO/IEC 27001 audit evidence and reports.
+- **Virtualization:** Proxmox VE virtual machines and containers, right-sized from utilization metrics.
 
 ---
 
-**CERTIFICATIONS**  
+## 💼 Experience
 
-*University of Kang Ning, Taiwan, Tainan ROC*  
-- CEFR English Proficiency Test 2018 Oct
-
----
-
-**ACHIEVEMENTS AND AWARDS**  
-
-- Distinction Pass in General Information Technology (GIT) Examination
-- Runner-Up in Football and Cricket, Open Inter-house Sports Meet
-- Runner-Up in Shot Put, Under-17 Inter-house Sports Meet
-- Literary Activities: Tamil and English Day Competitions
-- Students' Project Competition by Ministry of Education Sri Lanka with Microsoft
-- Best Attendance Student at Annual Event, 2012
-- Ranked as Top Performing Student at 2012 Annual Event
+| Role | Company | Dates |
+|---|---|---|
+| **DevOps Engineer** | OPStimus Solutions, Colombo, Sri Lanka | Mar 2025 – Present |
+| Associate DevOps Engineer | OPStimus Solutions | Mar 2024 – Feb 2025 |
+| Intern / Trainee | OPStimus Solutions | Sep 2023 – Feb 2024 |
+| IT Support Technician (L1/L2) | JY Optoelectronic Devices Co., Ltd., Tainan, Taiwan | Sep 2020 – Feb 2023 |
 
 ---
 
-**PROJECTS AND RESEARCHES**  
+## 🎓 Education & certifications
 
-- *Globalization on Innovation*
-- *Employee Management System Review*
-- *Practices of Network Security*
-- *Automation and Driving*
-- *How Artificial Intelligence Will Change Everything for Patients and Doctors*
+- **B.Sc. (Hons.), Digital Applications** — University of Kang Ning, Taiwan (2017 – 2022)
+- **AWS Certified Solutions Architect – Associate (SAA-C03)** — in progress
+- **HashiCorp Certified: Terraform Associate** — in progress
 
 ---
 
-**REFERENCES**  
+## 🎯 Looking for
 
-*Mr. Chien-Chih Chen*  
-- MEng in Computer Science, National Cheng Kung University, Tainan, Taiwan ROC
-- Lead Auditor ISO 27001, BS 10012, ISMS, PIMS
-- Professor & CIO, Dept. of Digital Application Management, University of Kang Ning
-- Contact No: +886-911-990220
-- Email: dahila@ukn.edu.tw
+DevOps Engineer, Cloud Engineer (AWS), Site Reliability Engineer and Platform / Infrastructure Engineer
+roles, in Sri Lanka or remote/international.
 
-*Dr. Chien-Chih (Brian) Chen*  
-- PhD in English, National Kaohsiung University, Taiwan ROC
-- Professor & Instructor, Dept. of Applied Foreign Languages, University of Kang Ning
-- Contact No: +886-911-990160
-- Email: cccc@ukn.edu.tw
-  
 ---
+
+## 📫 Contact
+
+- **LinkedIn:** [linkedin.com/in/abdul--muksith](https://www.linkedin.com/in/abdul--muksith)
+- **Email:** [abdulmuksith1996@gmail.com](mailto:abdulmuksith1996@gmail.com)
